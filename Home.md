@@ -9,7 +9,7 @@
 > The Welcome package disables itself after first launch, so don't forget to enable the package in the Settings View too.
 
 Tags
-* editor markdown atom
+* [editor](TagsEditor) [markdown](TagsMarkdown) [atom](TagsAtom)
 
 References
 * https://discuss.atom.io/t/atom-welcome-screen/15261
